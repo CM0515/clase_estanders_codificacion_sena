@@ -43,7 +43,13 @@ async function getMeteoData() {
     }
 }
 
-getMeteoData();
+function calcularSiUnEsPar(numero) {
+    return numero % 2 == 0;
+}
+
+
+console.log("El numero es par?", calcularSiUnEsPar(3));
+
 
 module.exports = {
     calcularSuma,
