@@ -1,0 +1,13 @@
+{
+  "name": "estandares-codificacion",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
